@@ -17,3 +17,6 @@ Algoritma
 10. Selesai
 
 Flowchart
+
+<img width="187" height="652" alt="tugas uts alpro drawio" src="https://github.com/user-attachments/assets/54d49ce7-1bce-4e6b-8bb6-055d95775d9b" />
+
